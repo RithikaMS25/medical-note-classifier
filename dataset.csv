@@ -1,0 +1,85 @@
+text,label
+
+Patient reports fever and persistent cough for three days,Symptoms
+Patient experiencing severe headache and dizziness,Symptoms
+Patient complains of chest pain and fatigue,Symptoms
+Patient has nausea and vomiting since morning,Symptoms
+Patient reports shortness of breath during exercise,Symptoms
+Patient experiencing body aches and chills,Symptoms
+Patient complains of abdominal pain and weakness,Symptoms
+Patient has sore throat and mild fever,Symptoms
+Patient reports loss of appetite and fatigue,Symptoms
+Patient experiencing joint pain and swelling,Symptoms
+Patient complains of persistent cough and chest tightness,Symptoms
+Patient experiencing dizziness and blurred vision,Symptoms
+Patient reports severe stomach pain and nausea,Symptoms
+Patient complains of frequent headaches and fatigue,Symptoms
+Patient experiencing chills and sweating,Symptoms
+Patient reports throat irritation and dry cough,Symptoms
+Patient complains of muscle pain and tiredness,Symptoms
+Patient experiencing high fever and weakness,Symptoms
+Patient reports persistent cough and mild fever,Symptoms
+Patient experiencing chest discomfort and dizziness,Symptoms
+
+Blood test confirmed diabetes diagnosis,Diagnosis
+MRI scan confirmed brain tumor,Diagnosis
+X-ray indicates lung infection,Diagnosis
+CT scan confirmed kidney stones,Diagnosis
+Blood test revealed high cholesterol levels,Diagnosis
+Doctor diagnosed hypertension after examination,Diagnosis
+Lab test confirmed bacterial infection,Diagnosis
+Ultrasound confirmed gallbladder stones,Diagnosis
+ECG results indicate heart arrhythmia,Diagnosis
+Doctor confirmed pneumonia after chest scan,Diagnosis
+Blood report shows anemia condition,Diagnosis
+Biopsy confirmed cancer cells present,Diagnosis
+Doctor diagnosed arthritis in knee joint,Diagnosis
+Lab report confirmed viral infection,Diagnosis
+CT scan revealed liver inflammation,Diagnosis
+Doctor confirmed thyroid disorder,Diagnosis
+MRI confirmed spinal disc problem,Diagnosis
+Blood sugar test confirmed diabetes,Diagnosis
+Doctor diagnosed bronchitis,Diagnosis
+Chest X-ray confirmed lung inflammation,Diagnosis
+
+Doctor advised physiotherapy sessions,Treatment
+Patient recommended regular exercise,Treatment
+Doctor suggested dietary changes,Treatment
+Patient advised complete bed rest,Treatment
+Doctor recommended surgery for knee injury,Treatment
+Patient advised hydration and rest,Treatment
+Doctor recommended physiotherapy for back pain,Treatment
+Patient advised lifestyle modification,Treatment
+Doctor suggested rehabilitation therapy,Treatment
+Patient recommended yoga for stress relief,Treatment
+Doctor advised physical therapy,Treatment
+Patient recommended weight reduction plan,Treatment
+Doctor suggested surgical procedure,Treatment
+Patient advised nutritional therapy,Treatment
+Doctor recommended breathing exercises,Treatment
+Patient advised pain management therapy,Treatment
+Doctor suggested regular monitoring,Treatment
+Patient advised physiotherapy rehabilitation,Treatment
+Doctor recommended stress management therapy,Treatment
+Patient advised post-surgery rehabilitation,Treatment
+
+Doctor prescribed paracetamol tablets,Medication
+Patient given amoxicillin antibiotics,Medication
+Doctor prescribed ibuprofen for pain relief,Medication
+Patient given insulin injection daily,Medication
+Doctor prescribed metformin tablets,Medication
+Patient given antihistamine medication,Medication
+Doctor prescribed vitamin D supplements,Medication
+Patient given aspirin tablets,Medication
+Doctor prescribed antibiotics for infection,Medication
+Patient given morphine injection for severe pain,Medication
+Doctor prescribed cough syrup medication,Medication
+Patient given antibiotic capsules,Medication
+Doctor prescribed blood pressure medication,Medication
+Patient given anti-inflammatory tablets,Medication
+Doctor prescribed pain relief medication,Medication
+Patient given insulin therapy medication,Medication
+Doctor prescribed antifungal medication,Medication
+Patient given vitamin supplements,Medication
+Doctor prescribed steroid tablets,Medication
+Patient given antibiotic injection,Medication
